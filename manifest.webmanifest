@@ -1,0 +1,25 @@
+{
+  "name": "Trioo — SADECE İLK 3",
+  "short_name": "Trioo",
+  "description": "Reklamsız, SEO spam temizlenmiş İlk 3 işletme keşif platformu",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B1120",
+  "theme_color": "#0B1120",
+  "icons": [
+    {
+      "src": "./trioo-icon.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./trioo-app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
