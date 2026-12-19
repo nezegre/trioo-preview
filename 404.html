@@ -3,6 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="trioo-build" content="2026-12-19-v2" />
     <title>Trioo — SADECE İLK 3 | Reklamsız Kaliteli İşletme Keşfi</title>
     <meta
       name="description"
@@ -12,9 +13,9 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <meta name="apple-mobile-web-app-title" content="Trioo" />
-    <link rel="icon" type="image/png" href="./trioo-icon.png" />
-    <link rel="apple-touch-icon" sizes="512x512" href="./trioo-app-icon.png" />
-    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./trioo-icon.png?v=20261219-2" />
+    <link rel="apple-touch-icon" sizes="512x512" href="./trioo-app-icon.png?v=20261219-2" />
+    <link rel="manifest" href="./manifest.webmanifest?v=20261219-2" />
     <script>
       (function () {
         try {
@@ -24,10 +25,17 @@
           var meta = document.querySelector('meta[name="theme-color"]');
           if (meta) meta.setAttribute('content', t === 'light' ? '#F4F7FB' : '#0B1120');
         } catch (e) {}
+        try {
+          if ('serviceWorker' in navigator && navigator.serviceWorker.getRegistrations) {
+            navigator.serviceWorker.getRegistrations().then(function (regs) {
+              regs.forEach(function (reg) { reg.unregister(); });
+            }).catch(function () {});
+          }
+        } catch (e) {}
       })();
     </script>
-    <script type="module" crossorigin src="./assets/index-MoAeDrpX.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-C_m1LgX7.css">
+    <script type="module" crossorigin src="./assets/index-DYK0_jUs.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Bog-vUNv.css">
   </head>
   <body>
     <div id="root"></div>
